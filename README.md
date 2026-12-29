@@ -92,6 +92,3 @@ You can also include a short demonstration video showing the complete image-tran
 - Add more image-enhancement algorithms.
 - Measure processing latency and resource utilization.
 
-## Author
-
-Add your name, GitHub profile, and project details here.
